@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 
 export async function POST(request) {
   const body = await request.json();
-  const result = lockChoice(body);
+  const result = await lockChoice(body);
   if (result.error) {
     return NextResponse.json({ error: result.error }, { status: result.status });
   }

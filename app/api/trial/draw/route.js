@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 
 export async function POST(request) {
   const body = await request.json();
-  const result = drawStimulus(body);
+  const result = await drawStimulus(body);
   if (result.error) {
     return NextResponse.json(
       { error: result.error, retryAfterMs: result.retryAfterMs },

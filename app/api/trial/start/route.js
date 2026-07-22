@@ -5,7 +5,7 @@ export const dynamic = "force-dynamic";
 
 export async function POST(request) {
   const body = await request.json();
-  const trial = startTrial({
+  const trial = await startTrial({
     sessionId: body.sessionId,
     sequence: body.sequence,
     isPractice: Boolean(body.isPractice),

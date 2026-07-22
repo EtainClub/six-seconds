@@ -26,6 +26,9 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+# Firebase deploy cache
+/.firebase/
+
 # Hosting and editor metadata
 /.vercel/
 /.vscode/
