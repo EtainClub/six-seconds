@@ -1,0 +1,44 @@
+# Dependencies
+/node_modules/
+/.pnp
+.pnp.*
+
+# Next.js build output
+/.next/
+/out/
+/build/
+
+# Test and tooling output
+/coverage/
+.eslintcache
+*.tsbuildinfo
+
+# Local environment and secrets
+.env*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Hosting and editor metadata
+/.vercel/
+/.vscode/
+/.idea/
+/.codex/
+/.agents/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local, environment-specific visual review scripts
+/scripts/
+
+# Unused high-resolution source exports; the app serves WebP assets
+/public/stimuli/*.png
